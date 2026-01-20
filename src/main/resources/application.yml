@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: itsm-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/itsm_db
+    username: itsm_user
+    password: itsm_pass
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  mail:
+    host: localhost
+    port: 1025
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
